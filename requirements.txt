@@ -1,0 +1,9 @@
+streamlit
+streamlit-authenticator
+pandas
+plotly
+fpdf2
+geopy
+pydeck
+qrcode
+pillow	
